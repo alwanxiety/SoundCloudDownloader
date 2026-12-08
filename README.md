@@ -1,4 +1,4 @@
-# 🎵 SoundCloudDownloader
+# SoundCloudDownloader
 
 Консольный инструмент для скачивания треков и плейлистов со SoundCloud в максимальном качестве (`MP3 320kbps` + теги и обложки альбомов).
 
